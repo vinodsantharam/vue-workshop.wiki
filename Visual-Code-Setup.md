@@ -1,7 +1,7 @@
 Edit settings in VS Code and add thoses guys:
 
-
-`{
+```json
+{
     "eslint.validate": [
       {
         "language": "html",
@@ -24,4 +24,5 @@ Edit settings in VS Code and add thoses guys:
     "vetur.validation.template": false,
     "editor.formatOnSave": false,
     
-}`
+}
+```
